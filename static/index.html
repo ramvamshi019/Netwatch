@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NetWatch — Real‑Time Privacy & Network Anomaly Dashboard</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>NetWatch</h1>
+      <p>Real‑time Privacy & Network Anomaly Dashboard</p>
+      <div id="status">Connecting…</div>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h2>New Connections <span class="count" id="connCount">0</span></h2>
+        <ul id="connList" class="list"></ul>
+      </section>
+
+      <section class="panel">
+        <h2>DNS Queries <span class="count" id="dnsCount">0</span></h2>
+        <ul id="dnsList" class="list"></ul>
+      </section>
+
+      <section class="panel">
+        <h2>Events & Info</h2>
+        <ul id="infoList" class="list"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <small>v0.1.0 — This is an educational MVP. Do not rely on it for security enforcement.</small>
+    </footer>
+
+    <script src="/static/app.js"></script>  </body>
+</html>
